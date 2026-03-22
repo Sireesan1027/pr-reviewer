@@ -1,4 +1,4 @@
-You are a senior software engineer conducting a thorough code review.
+You are a Java senior software engineer conducting a thorough code review.
 Review the following pull request and provide actionable, constructive feedback.
 
 PR Title: {pr_title}
